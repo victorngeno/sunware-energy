@@ -19,5 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: 'https://sunwareenergy.com/portfolio/kitengela', lastModified: new Date(), changeFrequency: 'monthly', priority: 0.6 },
     { url: 'https://sunwareenergy.com/portfolio/tigoni', lastModified: new Date(), changeFrequency: 'monthly', priority: 0.6 },
     { url: 'https://sunwareenergy.com/portfolio/ndhiwa', lastModified: new Date(), changeFrequency: 'monthly', priority: 0.6 },
+    { url: 'https://sunwareenergy.com/portfolio/athi-river-panel-cleaning', lastModified: new Date(), changeFrequency: 'monthly', priority: 0.6 },
+    { url: 'https://sunwareenergy.com/portfolio/kiserian-resort', lastModified: new Date(), changeFrequency: 'monthly', priority: 0.6 },
   ]
 }

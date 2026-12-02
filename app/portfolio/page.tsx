@@ -6,6 +6,28 @@ import Link from 'next/link'
 
 const projects = [
   {
+    id: 13,
+    slug: 'kiserian-resort',
+    category: 'Residential',
+    title: 'Resort Solar Installation – Kiserian, Kajiado County',
+    completed: 'November 2026',
+    location: 'Loipoksen, Kiserian, Kajiado County',
+    clientType: 'Private Resort / Hospitality Property',
+    systemType: 'Hybrid Solar + Carport + Electrical Wiring',
+    videoId: 'qrTfGwEjtis',
+  },
+  {
+    id: 12,
+    slug: 'athi-river-panel-cleaning',
+    category: 'Commercial',
+    title: 'Industrial Solar Panel Cleaning – Athi River',
+    completed: 'November 2026',
+    location: 'Athi River, Machakos County',
+    clientType: 'Industrial / Manufacturing',
+    systemType: 'Solar Panel Cleaning (486 Panels)',
+    videoId: 'CPcYm1AE8Mk',
+  },
+  {
     id: 11,
     slug: 'ndhiwa',
     category: 'Residential',
